@@ -5,7 +5,7 @@ This is a Python project that solves 9x9 sudoku puzzles from a text file, with s
 
 # Usage
 <pre>
-python sudoku_solver.py path/to/puzzle.txt -o path/to/solved_puzzle.txt
+python sudoku_solver.py puzzle.txt -o solved_puzzle.txt
 </pre>
 
 - Input: A text file with 9 lines of 9 digits (0 represents an empty cell). Whitespace is ignored.
